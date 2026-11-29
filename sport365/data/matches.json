@@ -8,10 +8,10 @@
     "bl3",
     "dfb"
   ],
-  "updatedAt": "2026-11-28T22:23:10.163Z",
-  "retrievedAt": "2026-11-29T12:27:59.269Z",
-  "sourceFreshness": "stale",
-  "ageSeconds": 50689,
+  "updatedAt": "2026-11-29T21:27:16.113Z",
+  "retrievedAt": "2026-11-29T20:46:43.292Z",
+  "sourceFreshness": "fresh",
+  "ageSeconds": 0,
   "matches": [
     {
       "id": "83707",
@@ -61,7 +61,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-27T20:31:18.947",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83709",
@@ -95,7 +95,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-27T20:31:20.177",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84888",
@@ -129,7 +129,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-27T20:52:19.847",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83253",
@@ -195,7 +195,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-27T22:27:06.373",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83708",
@@ -245,7 +245,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T14:55:31.463",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83710",
@@ -287,7 +287,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T14:55:17.983",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83712",
@@ -329,7 +329,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T14:55:42.58",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84885",
@@ -387,7 +387,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T15:59:31.47",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84886",
@@ -404,7 +404,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T16:19:00.36",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84887",
@@ -438,7 +438,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T16:19:31.1",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84890",
@@ -472,7 +472,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T16:20:28.927",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84893",
@@ -498,7 +498,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T16:20:23.687",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83250",
@@ -540,7 +540,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T17:23:49.047",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83251",
@@ -557,7 +557,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T17:22:19.7",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83252",
@@ -615,7 +615,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T17:20:50.94",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83254",
@@ -705,7 +705,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T17:28:02.89",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84894",
@@ -747,7 +747,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T18:25:42.483",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83247",
@@ -797,7 +797,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T20:24:54.263",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83722",
@@ -831,160 +831,368 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-28T22:23:10.163",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83715",
       "league": "2. Fußball-Bundesliga 2026/2027",
       "home": "1. FC Magdeburg",
       "away": "Energie Cottbus",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 2,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 47,
+          "player": "Anselmo García MacNulty",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 77,
+          "player": "M. Zukowski",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 87,
+          "player": "Dmytro Bogdanov",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-07-03T15:45:32.22",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T15:29:51.993",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83717",
       "league": "2. Fußball-Bundesliga 2026/2027",
       "home": "Eintracht Braunschweig",
       "away": "VfL Wolfsburg",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 1,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 80,
+          "player": "R. Glatzel",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 90,
+          "player": "Robin Heusser",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-07-03T15:45:42.787",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T15:21:47.157",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83719",
       "league": "2. Fußball-Bundesliga 2026/2027",
       "home": "SpVgg Greuther Fürth",
       "away": "DSC Arminia Bielefeld",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "finished": true,
       "events": [],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-07-03T15:45:52.8",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T15:20:11.967",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84891",
       "league": "3. Liga 2026/2027",
       "home": "Viktoria Köln",
       "away": "Fortuna Köln",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 4,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 12,
+          "player": "R. Aigbekaen",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 45,
+          "player": "Tobias Eisenhuth",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 47,
+          "player": "P. Fallmann",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 54,
+          "player": "L. Wolf",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 63,
+          "player": "T. Kloss",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-09-28T16:56:42.91",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T17:26:20.43",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83249",
       "league": "1. Fußball-Bundesliga 2026/2027",
       "home": "SC Freiburg",
       "away": "RB Leipzig",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T14:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 2,
+      "awayScore": 2,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 11,
+          "player": "I. Matanovic",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 43,
+          "player": "M. Eggestein",
+          "team": "home",
+          "detail": "ركلة جزاء",
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 53,
+          "player": "C. Nkunku",
+          "team": "away",
+          "detail": "ركلة جزاء",
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 93,
+          "player": "C. Baumgartner",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-20T11:59:24.427",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T17:25:21.69",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84889",
       "league": "3. Liga 2026/2027",
       "home": "SV Wehen Wiesbaden",
       "away": "SV Meppen",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T15:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 1,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 31,
+          "player": "Hübner",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 73,
+          "player": "L. Sprekelmayer",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-09-28T16:56:54.013",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T18:26:47.493",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83248",
       "league": "1. Fußball-Bundesliga 2026/2027",
       "home": "TSG Hoffenheim",
       "away": "FC Augsburg",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T16:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 0,
+      "awayScore": 4,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 12,
+          "player": "Y. Keitel",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 23,
+          "player": "F. Rieder",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 34,
+          "player": "M. Wolf ",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 45,
+          "player": "J. Bah",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-09-10T17:31:33.25",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T19:30:05.21",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "83246",
       "league": "1. Fußball-Bundesliga 2026/2027",
       "home": "Borussia Dortmund",
       "away": "Bayer 04 Leverkusen",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T18:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 1,
+      "awayScore": 2,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 8,
+          "player": "F. Nmecha",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 69,
+          "player": "P. Schick",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 80,
+          "player": "E. Fernández",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-20T12:00:17.863",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T21:24:56.217",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "84892",
       "league": "3. Liga 2026/2027",
       "home": "FC Ingolstadt 04",
       "away": "Jahn Regensburg",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-11-29T18:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 1,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 61,
+          "player": "S. Stolze",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 85,
+          "player": "D. Kaygin",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-09-28T16:57:11.823",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "sourceUpdatedAt": "2026-11-29T21:27:16.113",
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88750",
@@ -1001,7 +1209,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:51:07.937",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88755",
@@ -1018,7 +1226,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:51:35.26",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88752",
@@ -1035,7 +1243,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:51:53.953",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88753",
@@ -1052,7 +1260,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:52:10.57",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88751",
@@ -1069,7 +1277,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:52:34.18",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88754",
@@ -1086,7 +1294,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:52:53.35",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88749",
@@ -1103,7 +1311,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:53:15.503",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     },
     {
       "id": "88756",
@@ -1120,7 +1328,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:53:29.83",
-      "recordUpdatedAt": "2026-11-29T12:27:59.269Z"
+      "recordUpdatedAt": "2026-11-29T20:46:43.292Z"
     }
   ],
   "reason": null,
