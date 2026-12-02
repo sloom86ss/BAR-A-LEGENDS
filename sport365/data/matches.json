@@ -8,269 +8,77 @@
     "bl3",
     "dfb"
   ],
-  "updatedAt": "2026-11-29T21:27:16.113Z",
-  "retrievedAt": "2026-12-01T16:14:32.868Z",
+  "updatedAt": "2026-12-01T22:40:28.350Z",
+  "retrievedAt": "2026-12-02T13:53:18.960Z",
   "sourceFreshness": "stale",
-  "ageSeconds": 154036,
+  "ageSeconds": 54770,
   "matches": [
     {
-      "id": "83707",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "1. FC Heidenheim 1846",
-      "away": "1. FC Nürnberg",
+      "id": "88750",
+      "league": "DFB Pokal 2026/2027",
+      "home": "VfB Stuttgart",
+      "away": "Dynamo Dresden",
       "status": "انتهت",
       "statusConfidence": "source_confirmed",
       "minute": null,
-      "kickoff": "2026-11-27T17:30:00Z",
-      "homeScore": 3,
+      "kickoff": "2026-12-01T17:00:00Z",
+      "homeScore": 2,
       "awayScore": 1,
       "finished": true,
       "events": [
         {
           "type": "هدف",
-          "minute": 13,
-          "player": "P. Mainka",
+          "minute": 22,
+          "player": "C. Führich",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 39,
-          "player": "M. Costly",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 61,
-          "player": "B. Zivzivadze",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 65,
-          "player": "J. Schöppner",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-27T20:31:18.947",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83709",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "VfL Bochum",
-      "away": "SV Darmstadt 98",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-27T17:30:00Z",
-      "homeScore": 2,
-      "awayScore": 0,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 81,
-          "player": "P. Hofmann",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 94,
-          "player": "B. Taz",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-27T20:31:20.177",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84888",
-      "league": "3. Liga 2026/2027",
-      "home": "Hansa Rostock",
-      "away": "TSV Havelse",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-27T18:00:00Z",
-      "homeScore": 2,
-      "awayScore": 0,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 23,
-          "player": "D. Kopacz",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 57,
-          "player": "A. Voglsammer",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-27T20:52:19.847",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83253",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "SV Werder Bremen",
-      "away": "Borussia Mönchengladbach",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-27T19:30:00Z",
-      "homeScore": 3,
-      "awayScore": 3,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 27,
-          "player": "K. Diks",
+          "minute": 47,
+          "player": "Thomas Keller",
           "team": "away",
           "detail": "ركلة جزاء",
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 38,
-          "player": "E. Dinkçi",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 46,
-          "player": "F. Honorat",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 78,
-          "player": "F. Honorat",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 85,
-          "player": "E. Dinkçi",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 92,
-          "player": "N. Füllkrug",
+          "minute": 53,
+          "player": "B. El Khannouss",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
         }
       ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-27T22:27:06.373",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "sourceUpdatedAt": "2026-12-01T19:56:47.453",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
-      "id": "83708",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "Hertha BSC",
-      "away": "Karlsruher SC",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T12:00:00Z",
-      "homeScore": 4,
-      "awayScore": 0,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 41,
-          "player": "J. Brekalo",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 50,
-          "player": "S. Grønning",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 57,
-          "player": "S. Grønning",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 64,
-          "player": "J. Brekalo",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T14:55:31.463",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83712",
-      "league": "2. Fußball-Bundesliga 2026/2027",
+      "id": "88755",
+      "league": "DFB Pokal 2026/2027",
       "home": "Holstein Kiel",
-      "away": "1. FC Kaiserslautern",
+      "away": "1. FC Köln",
       "status": "انتهت",
       "statusConfidence": "source_confirmed",
       "minute": null,
-      "kickoff": "2026-11-28T12:00:00Z",
-      "homeScore": 2,
-      "awayScore": 0,
+      "kickoff": "2026-12-01T17:00:00Z",
+      "homeScore": 5,
+      "awayScore": 2,
       "finished": true,
       "events": [
         {
           "type": "هدف",
-          "minute": 54,
-          "player": "Phil Harres",
+          "minute": 7,
+          "player": "Gyan de Regt",
           "team": "home",
-          "detail": "ركلة جزاء",
+          "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 66,
+          "minute": 9,
           "player": "J. Therkelsen",
           "team": "home",
           "detail": null,
@@ -278,328 +86,24 @@
         },
         {
           "type": "هدف",
-          "minute": 68,
-          "player": "Lasse Rosenboom",
-          "team": null,
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T14:55:42.58",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83710",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "Dynamo Dresden",
-      "away": "FC St. Pauli",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T12:00:00Z",
-      "homeScore": 2,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 0,
-          "player": null,
+          "minute": 17,
+          "player": "S. El Mala",
           "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 94,
-          "player": "Thomas Keller",
-          "team": "home",
           "detail": "ركلة جزاء",
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 95,
-          "player": "Kaan Inanoglu",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T14:55:17.983",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84885",
-      "league": "3. Liga 2026/2027",
-      "home": "Würzburger Kickers",
-      "away": "Fortuna Düsseldorf",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T13:00:00Z",
-      "homeScore": 3,
-      "awayScore": 2,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 17,
-          "player": "Xaver Kiefersauer",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 25,
-          "player": "F. Gerezgiher",
+          "minute": 50,
+          "player": "L. Maina",
           "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 37,
-          "player": "Liam Omore",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 51,
-          "player": "T. Kraus",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 93,
-          "player": "Erik Wekesser",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T15:59:31.47",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84886",
-      "league": "3. Liga 2026/2027",
-      "home": "Preußen Münster",
-      "away": "SC Verl",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T13:00:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
-      "finished": true,
-      "events": [],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T16:19:00.36",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84887",
-      "league": "3. Liga 2026/2027",
-      "home": "Rot-Weiss Essen",
-      "away": "TSG 1899 Hoffenheim II",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T13:00:00Z",
-      "homeScore": 2,
-      "awayScore": 0,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 20,
-          "player": "Janne Sietan",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 68,
-          "player": "J. Hofmann",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T16:19:31.1",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84890",
-      "league": "3. Liga 2026/2027",
-      "home": "SV Waldhof Mannheim",
-      "away": "VfB Stuttgart II",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T13:00:00Z",
-      "homeScore": 1,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 32,
-          "player": "T. Boyd",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 74,
-          "player": "Tim van der Leij",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T16:20:28.927",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84893",
-      "league": "3. Liga 2026/2027",
-      "home": "1. FC Saarbrücken",
-      "away": "Alemannia Aachen",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T13:00:00Z",
-      "homeScore": 0,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 56,
-          "player": "M. Schroers",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T16:20:23.687",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83251",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "Hamburger SV",
-      "away": "FC Bayern München",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
-      "finished": true,
-      "events": [],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T17:22:19.7",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83250",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC Union Berlin",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeScore": 2,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 37,
-          "player": "M. Aebischer",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 85,
-          "player": "P. Tietz",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 92,
-          "player": "A. Caci",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T17:23:49.047",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83252",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "1. FC Köln",
-      "away": "SV 07 Elversberg",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeScore": 5,
-      "awayScore": 0,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 8,
-          "player": "M. Bülter",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 16,
-          "player": "S. El Mala",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 39,
-          "player": "M. Bülter",
-          "team": "home",
           "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
           "minute": 63,
-          "player": "M. Bülter",
+          "player": "Gyan de Regt",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
@@ -607,291 +111,7 @@
         {
           "type": "هدف",
           "minute": 68,
-          "player": "S. El Mala",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T17:20:50.94",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83254",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "SC Paderborn 07",
-      "away": "FC Schalke 04",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeScore": 8,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 21,
-          "player": "Jano ter Horst",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 39,
-          "player": "S. Marino",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 49,
-          "player": "S. Marino",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 55,
-          "player": "S. Tigges",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 57,
-          "player": "S. Marino",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 59,
-          "player": "A. Aouchiche",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 73,
-          "player": "D. Zeitler",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 85,
-          "player": "G. Vidovic",
-          "team": "home",
-          "detail": "ركلة جزاء",
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 96,
-          "player": "Felix Götze",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T17:28:02.89",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84894",
-      "league": "3. Liga 2026/2027",
-      "home": "SG Sonnenhof Großaspach",
-      "away": "MSV Duisburg",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T15:30:00Z",
-      "homeScore": 1,
-      "awayScore": 2,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 25,
-          "player": "D. Kother",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 30,
-          "player": "D. Kother",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 90,
-          "player": "Marius Uhl",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T18:25:42.483",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83247",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T17:30:00Z",
-      "homeScore": 2,
-      "awayScore": 2,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 42,
-          "player": "G. Prömel",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 47,
-          "player": "A. Knauff",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 54,
-          "player": "L. Jaquez",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 62,
-          "player": "Younes Ebnoutalib",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T20:24:54.263",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83722",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "VfL Osnabrück",
-      "away": "Hannover 96",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-28T19:30:00Z",
-      "homeScore": 0,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 0,
-          "player": null,
-          "team": null,
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 72,
-          "player": "Mustapha Bundu",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-28T22:23:10.163",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83717",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "Eintracht Braunschweig",
-      "away": "VfL Wolfsburg",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": 1,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 80,
-          "player": "R. Glatzel",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 90,
-          "player": "Robin Heusser",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T15:21:47.157",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83715",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "1. FC Magdeburg",
-      "away": "Energie Cottbus",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": 2,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 47,
-          "player": "Anselmo García MacNulty",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 77,
-          "player": "M. Zukowski",
+          "player": "Gyan de Regt",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
@@ -899,368 +119,131 @@
         {
           "type": "هدف",
           "minute": 87,
-          "player": "Dmytro Bogdanov",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T15:29:51.993",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83719",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "home": "SpVgg Greuther Fürth",
-      "away": "DSC Arminia Bielefeld",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
-      "finished": true,
-      "events": [],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T15:20:11.967",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84891",
-      "league": "3. Liga 2026/2027",
-      "home": "Viktoria Köln",
-      "away": "Fortuna Köln",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T12:30:00Z",
-      "homeScore": 4,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 12,
-          "player": "R. Aigbekaen",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 45,
-          "player": "Tobias Eisenhuth",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 47,
-          "player": "P. Fallmann",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 54,
-          "player": "L. Wolf",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 63,
-          "player": "T. Kloss",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T17:26:20.43",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83249",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T14:30:00Z",
-      "homeScore": 2,
-      "awayScore": 2,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 11,
-          "player": "I. Matanovic",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 43,
-          "player": "M. Eggestein",
+          "player": "Phil Harres",
           "team": "home",
           "detail": "ركلة جزاء",
           "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 53,
-          "player": "C. Nkunku",
-          "team": "away",
-          "detail": "ركلة جزاء",
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 93,
-          "player": "C. Baumgartner",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
         }
       ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T17:25:21.69",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84889",
-      "league": "3. Liga 2026/2027",
-      "home": "SV Wehen Wiesbaden",
-      "away": "SV Meppen",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T15:30:00Z",
-      "homeScore": 1,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 31,
-          "player": "Hübner",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 73,
-          "player": "L. Sprekelmayer",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T18:26:47.493",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83248",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "TSG Hoffenheim",
-      "away": "FC Augsburg",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T16:30:00Z",
-      "homeScore": 0,
-      "awayScore": 4,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 12,
-          "player": "Y. Keitel",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 23,
-          "player": "F. Rieder",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 34,
-          "player": "M. Wolf ",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 45,
-          "player": "J. Bah",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T19:30:05.21",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "83246",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "Borussia Dortmund",
-      "away": "Bayer 04 Leverkusen",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T18:30:00Z",
-      "homeScore": 1,
-      "awayScore": 2,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 8,
-          "player": "F. Nmecha",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 69,
-          "player": "P. Schick",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 80,
-          "player": "E. Fernández",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T21:24:56.217",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "84892",
-      "league": "3. Liga 2026/2027",
-      "home": "FC Ingolstadt 04",
-      "away": "Jahn Regensburg",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-11-29T18:30:00Z",
-      "homeScore": 1,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 61,
-          "player": "S. Stolze",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 85,
-          "player": "D. Kaygin",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-29T21:27:16.113",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "88750",
-      "league": "DFB Pokal 2026/2027",
-      "home": "VfB Stuttgart",
-      "away": "Dynamo Dresden",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
-      "minute": null,
-      "kickoff": "2026-12-01T17:00:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-04T16:51:07.937",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
-    },
-    {
-      "id": "88755",
-      "league": "DFB Pokal 2026/2027",
-      "home": "Holstein Kiel",
-      "away": "1. FC Köln",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
-      "minute": null,
-      "kickoff": "2026-12-01T17:00:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-04T16:51:35.26",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "sourceUpdatedAt": "2026-12-01T19:59:50.977",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
       "id": "88752",
       "league": "DFB Pokal 2026/2027",
       "home": "FC Bayern München",
       "away": "Hertha BSC",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-12-01T19:45:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 6,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 2,
+          "player": "M. Olise",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 12,
+          "player": "J. Kimmich",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 22,
+          "player": "Aleksandar Pavlovic",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 45,
+          "player": "K. Sessa",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 67,
+          "player": "D. Upamecano",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 82,
+          "player": "Aleksandar Pavlovic",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 91,
+          "player": "Aleksandar Pavlovic",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-04T16:51:53.953",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "sourceUpdatedAt": "2026-12-01T22:40:28.35",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
       "id": "88753",
       "league": "DFB Pokal 2026/2027",
       "home": "Borussia Mönchengladbach",
       "away": "SV Darmstadt 98",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-12-01T19:45:00Z",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false,
-      "events": [],
+      "homeScore": 1,
+      "awayScore": 2,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 50,
+          "player": "Milan Smit",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 59,
+          "player": "K. Itakura",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 83,
+          "player": "Fynn Lakenmacher",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-04T16:52:10.57",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "sourceUpdatedAt": "2026-12-01T22:40:11.2",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
       "id": "88751",
@@ -1277,7 +260,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:52:34.18",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
       "id": "88754",
@@ -1294,7 +277,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:52:53.35",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
       "id": "88749",
@@ -1311,7 +294,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:53:15.503",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     },
     {
       "id": "88756",
@@ -1328,7 +311,483 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-04T16:53:29.83",
-      "recordUpdatedAt": "2026-12-01T16:14:32.868Z"
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83741",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "DSC Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-04T17:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-05T16:27:22.55",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83742",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "Energie Cottbus",
+      "away": "VfL Osnabrück",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-04T17:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-05T16:27:34.56",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84895",
+      "league": "3. Liga 2026/2027",
+      "home": "MSV Duisburg",
+      "away": "SV Waldhof Mannheim",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-04T18:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-13T07:04:42.36",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83255",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-04T19:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:03:48.8",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83733",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "1. FC Kaiserslautern",
+      "away": "SpVgg Greuther Fürth",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T12:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-05T16:28:15.243",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83735",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "1. FC Nürnberg",
+      "away": "VfL Bochum",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T12:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-05T16:28:24.38",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83738",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "Karlsruher SC",
+      "away": "Holstein Kiel",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T12:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-05T16:28:38.627",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84897",
+      "league": "3. Liga 2026/2027",
+      "home": "SC Verl",
+      "away": "FC Ingolstadt 04",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T13:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-09T08:47:56.28",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84899",
+      "league": "3. Liga 2026/2027",
+      "home": "VfB Stuttgart II",
+      "away": "SG Sonnenhof Großaspach",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T13:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-09T08:48:17.973",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84901",
+      "league": "3. Liga 2026/2027",
+      "home": "Fortuna Köln",
+      "away": "Hansa Rostock",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T13:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-09T08:48:38.883",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84902",
+      "league": "3. Liga 2026/2027",
+      "home": "SV Meppen",
+      "away": "Rot-Weiss Essen",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T13:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-09T08:48:46.633",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84903",
+      "league": "3. Liga 2026/2027",
+      "home": "Würzburger Kickers",
+      "away": "Viktoria Köln",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T13:00:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-09T08:48:57.55",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83261",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "1. FC Union Berlin",
+      "away": "Hamburger SV",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T14:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:06:07.02",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83256",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "RB Leipzig",
+      "away": "1. FSV Mainz 05",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T14:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:04:13.88",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83257",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T14:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:04:31.213",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83258",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T14:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:05:20.56",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83260",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "FC Augsburg",
+      "away": "1. FC Köln",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T14:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:05:37.03",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84904",
+      "league": "3. Liga 2026/2027",
+      "home": "Fortuna Düsseldorf",
+      "away": "SV Wehen Wiesbaden",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T15:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-13T07:05:17.203",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83259",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "Eintracht Frankfurt",
+      "away": "SV Werder Bremen",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T17:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:06:32.693",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83731",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "Hannover 96",
+      "away": "Hertha BSC",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-05T19:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-05T16:28:54.327",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83726",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "VfL Wolfsburg",
+      "away": "1. FC Magdeburg",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T12:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-03T15:46:36.987",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83729",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "FC St. Pauli",
+      "away": "1. FC Heidenheim 1846",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T12:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-03T15:46:46.407",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83732",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "home": "SV Darmstadt 98",
+      "away": "Eintracht Braunschweig",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T12:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-07-03T15:47:04.823",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84898",
+      "league": "3. Liga 2026/2027",
+      "home": "Jahn Regensburg",
+      "away": "Preußen Münster",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T12:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-13T13:49:24.113",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83262",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T14:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:06:44.767",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84900",
+      "league": "3. Liga 2026/2027",
+      "home": "TSG 1899 Hoffenheim II",
+      "away": "1. FC Saarbrücken",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T15:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-13T13:49:40.937",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "83263",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T16:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-20T12:07:02.16",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
+    },
+    {
+      "id": "84896",
+      "league": "3. Liga 2026/2027",
+      "home": "Alemannia Aachen",
+      "away": "TSV Havelse",
+      "status": "لم تبدأ",
+      "statusConfidence": "time_based",
+      "minute": null,
+      "kickoff": "2026-12-06T18:30:00Z",
+      "homeScore": null,
+      "awayScore": null,
+      "finished": false,
+      "events": [],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-11-13T07:05:48.94",
+      "recordUpdatedAt": "2026-12-02T13:53:18.960Z"
     }
   ],
   "reason": null,
