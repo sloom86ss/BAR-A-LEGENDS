@@ -8,10 +8,10 @@
     "bl3",
     "dfb"
   ],
-  "updatedAt": "2026-12-02T22:46:56.883Z",
-  "retrievedAt": "2026-12-04T08:55:41.644Z",
-  "sourceFreshness": "stale",
-  "ageSeconds": 122924,
+  "updatedAt": "2026-12-04T18:32:13.460Z",
+  "retrievedAt": "2026-12-04T17:32:14.572Z",
+  "sourceFreshness": "fresh",
+  "ageSeconds": 0,
   "matches": [
     {
       "id": "88750",
@@ -53,7 +53,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T19:56:47.453",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88755",
@@ -127,7 +127,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T19:59:50.977",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88752",
@@ -201,7 +201,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T22:40:28.35",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88753",
@@ -243,7 +243,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T22:40:11.2",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88751",
@@ -333,7 +333,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-02T20:41:52.27",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88754",
@@ -375,7 +375,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-02T19:51:51.807",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88749",
@@ -449,7 +449,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-02T22:40:24.273",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "88756",
@@ -491,41 +491,41 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-02T22:46:56.883",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83741",
       "league": "2. Fußball-Bundesliga 2026/2027",
       "home": "DSC Arminia Bielefeld",
       "away": "Dynamo Dresden",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "موعد البداية مضى — الحالة غير مؤكدة",
+      "statusConfidence": "unknown",
       "minute": null,
       "kickoff": "2026-12-04T17:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "finished": false,
       "events": [],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-05T16:27:22.55",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "sourceUpdatedAt": "2026-12-04T18:32:11.677",
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83742",
       "league": "2. Fußball-Bundesliga 2026/2027",
       "home": "Energie Cottbus",
       "away": "VfL Osnabrück",
-      "status": "لم تبدأ",
-      "statusConfidence": "time_based",
+      "status": "موعد البداية مضى — الحالة غير مؤكدة",
+      "statusConfidence": "unknown",
       "minute": null,
       "kickoff": "2026-12-04T17:30:00Z",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "finished": false,
       "events": [],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-11-05T16:27:34.56",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "sourceUpdatedAt": "2026-12-04T18:32:13.46",
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84895",
@@ -542,7 +542,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-13T07:04:42.36",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83255",
@@ -559,7 +559,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:03:48.8",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83733",
@@ -576,7 +576,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-05T16:28:15.243",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83735",
@@ -593,7 +593,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-05T16:28:24.38",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83738",
@@ -610,7 +610,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-05T16:28:38.627",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84897",
@@ -627,7 +627,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-09T08:47:56.28",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84899",
@@ -644,7 +644,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-09T08:48:17.973",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84901",
@@ -661,7 +661,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-09T08:48:38.883",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84902",
@@ -678,7 +678,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-09T08:48:46.633",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84903",
@@ -695,7 +695,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-09T08:48:57.55",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83256",
@@ -712,7 +712,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:04:13.88",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83257",
@@ -729,7 +729,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:04:31.213",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83258",
@@ -746,7 +746,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:05:20.56",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83260",
@@ -763,7 +763,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:05:37.03",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83261",
@@ -780,7 +780,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:06:07.02",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84904",
@@ -797,7 +797,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-13T07:05:17.203",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83259",
@@ -814,7 +814,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:06:32.693",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83731",
@@ -831,7 +831,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-05T16:28:54.327",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83726",
@@ -848,7 +848,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-03T15:46:36.987",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83729",
@@ -865,7 +865,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-03T15:46:46.407",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83732",
@@ -882,7 +882,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-07-03T15:47:04.823",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84898",
@@ -899,7 +899,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-13T13:49:24.113",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83262",
@@ -916,7 +916,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:06:44.767",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84900",
@@ -933,7 +933,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-13T13:49:40.937",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "83263",
@@ -950,7 +950,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-20T12:07:02.16",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     },
     {
       "id": "84896",
@@ -967,7 +967,7 @@
       "events": [],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-11-13T07:05:48.94",
-      "recordUpdatedAt": "2026-12-04T08:55:41.644Z"
+      "recordUpdatedAt": "2026-12-04T17:32:14.572Z"
     }
   ],
   "reason": null,
