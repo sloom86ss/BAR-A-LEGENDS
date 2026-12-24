@@ -9,9 +9,9 @@
     "dfb"
   ],
   "updatedAt": "2026-12-20T21:40:33.160Z",
-  "retrievedAt": "2026-12-24T04:16:15.203Z",
+  "retrievedAt": "2026-12-24T11:31:19.743Z",
   "sourceFreshness": "stale",
-  "ageSeconds": 282942,
+  "ageSeconds": 309046,
   "matches": [
     {
       "id": "88750",
@@ -53,7 +53,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T19:56:47.453",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "88755",
@@ -127,7 +127,49 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T19:59:50.977",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
+    },
+    {
+      "id": "88753",
+      "league": "DFB Pokal 2026/2027",
+      "home": "Borussia Mönchengladbach",
+      "away": "SV Darmstadt 98",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
+      "minute": null,
+      "kickoff": "2026-12-01T19:45:00Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 50,
+          "player": "Milan Smit",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 59,
+          "player": "K. Itakura",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 83,
+          "player": "Fynn Lakenmacher",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-12-01T22:40:11.2",
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "88752",
@@ -201,49 +243,49 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-01T22:40:28.35",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
-      "id": "88753",
+      "id": "88754",
       "league": "DFB Pokal 2026/2027",
-      "home": "Borussia Mönchengladbach",
-      "away": "SV Darmstadt 98",
+      "home": "1. FC Kaiserslautern",
+      "away": "SC Freiburg",
       "status": "انتهت",
       "statusConfidence": "source_confirmed",
       "minute": null,
-      "kickoff": "2026-12-01T19:45:00Z",
+      "kickoff": "2026-12-02T17:00:00Z",
       "homeScore": 1,
       "awayScore": 2,
       "finished": true,
       "events": [
         {
           "type": "هدف",
-          "minute": 50,
-          "player": "Milan Smit",
+          "minute": 42,
+          "player": "Y. Suzuki",
           "team": "away",
           "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 59,
-          "player": "K. Itakura",
+          "minute": 54,
+          "player": "Ibrahim Kanaté",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 83,
-          "player": "Fynn Lakenmacher",
+          "minute": 71,
+          "player": "I. Matanovic",
           "team": "away",
           "detail": null,
           "confidence": "source_recorded"
         }
       ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-12-01T22:40:11.2",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "sourceUpdatedAt": "2026-12-02T19:51:51.807",
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "88751",
@@ -333,49 +375,49 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-02T20:41:52.27",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
-      "id": "88754",
+      "id": "88756",
       "league": "DFB Pokal 2026/2027",
-      "home": "1. FC Kaiserslautern",
-      "away": "SC Freiburg",
+      "home": "VfL Bochum",
+      "away": "FC Augsburg",
       "status": "انتهت",
       "statusConfidence": "source_confirmed",
       "minute": null,
-      "kickoff": "2026-12-02T17:00:00Z",
+      "kickoff": "2026-12-02T19:45:00Z",
       "homeScore": 1,
       "awayScore": 2,
       "finished": true,
       "events": [
         {
           "type": "هدف",
-          "minute": 42,
-          "player": "Y. Suzuki",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 54,
-          "player": "Ibrahim Kanaté",
+          "minute": 14,
+          "player": "Koji Miyoshi",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 71,
-          "player": "I. Matanovic",
+          "minute": 54,
+          "player": "M. Gregoritsch",
           "team": "away",
           "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 88,
+          "player": "F. Rieder",
+          "team": "away",
+          "detail": "ركلة جزاء",
           "confidence": "source_recorded"
         }
       ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-12-02T19:51:51.807",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "sourceUpdatedAt": "2026-12-02T22:46:56.883",
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "88749",
@@ -449,49 +491,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-02T22:40:24.273",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
-    },
-    {
-      "id": "88756",
-      "league": "DFB Pokal 2026/2027",
-      "home": "VfL Bochum",
-      "away": "FC Augsburg",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-12-02T19:45:00Z",
-      "homeScore": 1,
-      "awayScore": 2,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 14,
-          "player": "Koji Miyoshi",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 54,
-          "player": "M. Gregoritsch",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 88,
-          "player": "F. Rieder",
-          "team": "away",
-          "detail": "ركلة جزاء",
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-12-02T22:46:56.883",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83760",
@@ -541,7 +541,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-18T20:25:26.563",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83766",
@@ -567,7 +567,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-18T20:26:46.89",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84920",
@@ -593,7 +593,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-18T20:50:29.273",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83273",
@@ -627,7 +627,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T15:40:23.253",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83752",
@@ -661,7 +661,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T14:53:49.423",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83753",
@@ -719,7 +719,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T14:54:41.16",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83765",
@@ -793,7 +793,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T14:53:57.72",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84915",
@@ -819,7 +819,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T16:45:53.547",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84917",
@@ -885,7 +885,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T16:50:41.293",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84918",
@@ -911,7 +911,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T16:51:55.123",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84921",
@@ -961,7 +961,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T16:54:31.933",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84924",
@@ -1011,65 +1011,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T16:56:28.547",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
-    },
-    {
-      "id": "83275",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "status": "انتهت",
-      "statusConfidence": "source_confirmed",
-      "minute": null,
-      "kickoff": "2026-12-19T14:30:00Z",
-      "homeScore": 4,
-      "awayScore": 1,
-      "finished": true,
-      "events": [
-        {
-          "type": "هدف",
-          "minute": 11,
-          "player": "A. Moreira",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 82,
-          "player": "P. Schick",
-          "team": "home",
-          "detail": "ركلة جزاء",
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 88,
-          "player": "A. Moreira",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 90,
-          "player": "M. Pimpong",
-          "team": "away",
-          "detail": null,
-          "confidence": "source_recorded"
-        },
-        {
-          "type": "هدف",
-          "minute": 93,
-          "player": "N. Tella",
-          "team": "home",
-          "detail": null,
-          "confidence": "source_recorded"
-        }
-      ],
-      "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-12-19T17:33:23.953",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83277",
@@ -1127,7 +1069,41 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T17:23:02.503",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
+    },
+    {
+      "id": "83281",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "status": "انتهت",
+      "statusConfidence": "source_confirmed",
+      "minute": null,
+      "kickoff": "2026-12-19T14:30:00Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "finished": true,
+      "events": [
+        {
+          "type": "هدف",
+          "minute": 49,
+          "player": "A. Grønbæk",
+          "team": "away",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 52,
+          "player": "Francis Onyeka",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        }
+      ],
+      "source": "OpenLigaDB",
+      "sourceUpdatedAt": "2026-12-19T17:24:35.867",
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83278",
@@ -1177,41 +1153,65 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T17:22:53.733",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
-      "id": "83281",
+      "id": "83275",
       "league": "1. Fußball-Bundesliga 2026/2027",
-      "home": "SV 07 Elversberg",
-      "away": "Hamburger SV",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
       "status": "انتهت",
       "statusConfidence": "source_confirmed",
       "minute": null,
       "kickoff": "2026-12-19T14:30:00Z",
-      "homeScore": 1,
+      "homeScore": 4,
       "awayScore": 1,
       "finished": true,
       "events": [
         {
           "type": "هدف",
-          "minute": 49,
-          "player": "A. Grønbæk",
+          "minute": 11,
+          "player": "A. Moreira",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 82,
+          "player": "P. Schick",
+          "team": "home",
+          "detail": "ركلة جزاء",
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 88,
+          "player": "A. Moreira",
+          "team": "home",
+          "detail": null,
+          "confidence": "source_recorded"
+        },
+        {
+          "type": "هدف",
+          "minute": 90,
+          "player": "M. Pimpong",
           "team": "away",
           "detail": null,
           "confidence": "source_recorded"
         },
         {
           "type": "هدف",
-          "minute": 52,
-          "player": "Francis Onyeka",
+          "minute": 93,
+          "player": "N. Tella",
           "team": "home",
           "detail": null,
           "confidence": "source_recorded"
         }
       ],
       "source": "OpenLigaDB",
-      "sourceUpdatedAt": "2026-12-19T17:24:35.867",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "sourceUpdatedAt": "2026-12-19T17:33:23.953",
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84923",
@@ -1245,7 +1245,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T19:27:21.97",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83274",
@@ -1279,7 +1279,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T20:24:32.69",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83762",
@@ -1337,7 +1337,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-19T22:26:39.4",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83755",
@@ -1395,7 +1395,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T15:28:59.513",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83756",
@@ -1445,7 +1445,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T15:39:51.157",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83757",
@@ -1479,7 +1479,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T15:22:53.38",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84922",
@@ -1513,7 +1513,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T15:34:56.937",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83276",
@@ -1555,7 +1555,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T18:13:43.953",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84919",
@@ -1629,7 +1629,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T18:50:36.66",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83279",
@@ -1695,7 +1695,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T20:23:03.727",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "83280",
@@ -1737,7 +1737,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T21:40:33.16",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     },
     {
       "id": "84916",
@@ -1779,7 +1779,7 @@
       ],
       "source": "OpenLigaDB",
       "sourceUpdatedAt": "2026-12-20T21:24:33.297",
-      "recordUpdatedAt": "2026-12-24T04:16:15.203Z"
+      "recordUpdatedAt": "2026-12-24T11:31:19.743Z"
     }
   ],
   "reason": null,
